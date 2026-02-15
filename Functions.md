@@ -1,1 +1,2 @@
-# 📜 Script
+# 📜 BwBEX Functions
+
