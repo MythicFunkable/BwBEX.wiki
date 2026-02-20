@@ -41,14 +41,14 @@ local Parts = {
 
 | Parameter | Description                                                                                                                                           |
 | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| anim      | `Animation` An animation on your model that best corresponds to an inflation value that should be linked to the NBT inflation values provided by BwB. |
+| anim      | `Animation` The inflation animation of your model. |
 | smoothing | `number` A smoothing value for the inflation animation. Be sure to provide this!                                                                      |
 
 This function also possesses attributes!!
 
 | Parameter                  | Description                                                                                           |
 | -------------------------- | ----------------------------------------------------------------------------------------------------- |
-| `smoothInflate.targetTime` | `number` The internal target time on the provide animation that needs to be reached by this function. |
+| `smoothInflate.targetTime` | `number` The internal target time on the provided animation that needs to be reached by this function. |
 | `smoothInflate.anim`       | `Animation` The animation you gave to this function.                                                  |
 
 [Demonstration](https://github.com/user-attachments/assets/7306866f-c419-49a3-887f-08c1456ce674)
