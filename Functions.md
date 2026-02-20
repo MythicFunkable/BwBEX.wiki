@@ -11,7 +11,7 @@
 **Example of dictionary layout:**
 ```lua
 local Parts = {
-    [2] = { -- intensity, parts
+    [2] = { -- intensity = {parts}
         modelpaths.HighBelly,
         modelpaths.MidBelly,
         modelpaths.LowBelly,
