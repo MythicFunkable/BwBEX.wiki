@@ -63,7 +63,7 @@ Particle logic cloned from the original Honest John model. Causes your body to e
 
 | **Parameter** | **Description**                                                                                                                                  |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| model         | `any` The path to the primary player model (or otherwise, all models that must be temporarily hidden) while dead.                                |
+| model         | `ModelPart OR table` The path to the primary player model (or otherwise, all models that must be temporarily hidden) while dead.                                |
 | scraps        | `ModelPart` The path to your SCRAPS model. Check out Honest John for a proper format.                                                            |
 | threshold     | `number` A percentage (number from 0 to 1) of the inflation meter that must be filled before death causes scraps to spawn. Default is 0.5 (50%). |
 
