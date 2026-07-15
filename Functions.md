@@ -51,7 +51,7 @@ local Parts = {
 }
 ```
 
-[[Demonstration](https://github.com/user-attachments/assets/f51149d3-1f28-46d6-98f6-6dc4df056ab8)](https://github.com/user-attachments/assets/f51149d3-1f28-46d6-98f6-6dc4df056ab8)
+![Demonstration](https://github.com/user-attachments/assets/f51149d3-1f28-46d6-98f6-6dc4df056ab8)](https://github.com/user-attachments/assets/f51149d3-1f28-46d6-98f6-6dc4df056ab8)
 ## `.float:new(model, blacklist?, threshold?, intensity?, offset?)`
 Causes your body to start floating at the specified threshold.
 
