@@ -56,7 +56,7 @@ smoothing | `number` A smoothing value for the inflation animation. Lower = more
 [Demonstration](https://github.com/user-attachments/assets/7306866f-c419-49a3-887f-08c1456ce674)
 
 ## `.scraps:new(model, scraps, threshold?)`
-**Requires [Confetti](https://github.com/Manuel-3/figura-scripts/tree/main/src/confetti)](https://github.com/Manuel-3/figura-scripts/tree/main/src/confetti) somewhere in your model!**
+**Requires [Confetti](https://github.com/Manuel-3/figura-scripts/tree/main/src/confetti) somewhere in your model!**
 Particle logic cloned from the original Honest John model. Causes your body to explode into scraps on death. Scales with the provided threshold, if any.
 
 Parameter | Description
