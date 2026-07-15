@@ -51,7 +51,7 @@ local Parts = {
 }
 ```
 
-![Demonstration](https://github.com/user-attachments/assets/f51149d3-1f28-46d6-98f6-6dc4df056ab8)](https://github.com/user-attachments/assets/f51149d3-1f28-46d6-98f6-6dc4df056ab8)
+[Demonstration](https://github.com/user-attachments/assets/f51149d3-1f28-46d6-98f6-6dc4df056ab8)](https://github.com/user-attachments/assets/f51149d3-1f28-46d6-98f6-6dc4df056ab8)
 ## `.float:new(model, blacklist?, threshold?, intensity?, offset?)`
 Causes your body to start floating at the specified threshold.
 
@@ -63,7 +63,7 @@ Causes your body to start floating at the specified threshold.
 | intensity | `number` A value that determines how intense this effect appears. Default is 1.                                                                                           |
 | offset    | `number` A value to determine the original offset of your model. This will help you keep the model from clipping into the floor when this module is active! Default is 0. |
 
-[[Demonstration](https://github.com/user-attachments/assets/bfb45fc9-bbfd-405d-bc27-9d8e1d88f38c)](https://github.com/user-attachments/assets/bfb45fc9-bbfd-405d-bc27-9d8e1d88f38c)
+[Demonstration](https://github.com/user-attachments/assets/bfb45fc9-bbfd-405d-bc27-9d8e1d88f38c)](https://github.com/user-attachments/assets/bfb45fc9-bbfd-405d-bc27-9d8e1d88f38c)
 ## `.smoothInflate:new(anim, smoothing?)`
 Smooths out the inflation animation of your model using the specified smoothing value.
 
